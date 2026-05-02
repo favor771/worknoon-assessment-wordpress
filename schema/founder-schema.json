@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "John Doe",
+  "jobTitle": "Founder",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Worknoon"
+  },
+  "sameAs": [
+    "https://linkedin.com/in/johndoe"
+  ]
+}

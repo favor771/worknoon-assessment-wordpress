@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Worknoon",
+  "url": "https://assessmentwork.ezinnesameke.com.ng",
+  "logo": "https://assessmentwork.ezinnesameke.com.ng/logo.png",
+  "description": "Worknoon provides WordPress development, SEO optimization, and workflow automation solutions.",
+  "sameAs": [
+    "https://linkedin.com/company/worknoon",
+    "https://twitter.com/worknoon"
+  ]
+}
